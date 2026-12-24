@@ -42,3 +42,6 @@ strip = true
 
 [package.metadata.layers]
 tier = "L0"
+
+[profile.test]
+overflow-checks = true
